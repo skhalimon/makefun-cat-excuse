@@ -19,3 +19,10 @@ Writes `entry.txt` into the given directory (default `/output`).
 ## License
 
 MIT — see `LICENSE`.
+
+The joke treats the cat as a landlord enforcing a lease.
+Sunbeam access is the rent the vase failed to pay.
+Treats are the only currency this landlord accepts.
+Eviction sounds official, which makes the denial funnier.
+One sentence keeps the punchline landing fast.
+No apology is offered, because cats never apologize.
